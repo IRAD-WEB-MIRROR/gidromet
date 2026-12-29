@@ -197,9 +197,9 @@
    "kit_phone": "Tel.",
    "kit_board": "Zonanın bardık mamlekettik organdarının bosh orundarı Gubernatordun apparatının portalında da birge jarıyalanat:",
    "kit_nav": "Kızmat",
-   "kh1": "Irad Gidromet Nurzhandagy aba sapaty boyuncha maalymat berdi; turgundarga aldyn ala saktanuu aytyldy",
-   "kh2": "Jılıtuu mezgili: aba sapatı",
-   "kh3": "Too ashuuları: algachkı kar"
+   "kh1": "Ayazda da dizeldin baasy özgörgön jok: litrine 6,10 som",
+   "kh2": "Irad Gidromet Nurzhandagy aba sapaty boyuncha maalymat berdi; turgundarga aldyn ala saktanuu aytyldy",
+   "kh3": "Jılıtuu mezgili: aba sapatı"
   },
   "ru": {
    "kit_home": "Главная",
@@ -248,9 +248,9 @@
    "kit_phone": "Тел.",
    "kit_board": "Вакансии всех государственных органов Зоны также публикуются вместе на портале Аппарата губернатора:",
    "kit_nav": "Служба",
-   "kh1": "Ирад Гидромет сообщил о качестве воздуха в Нуржане; жителям даны рекомендации на период инверсии",
-   "kh2": "Отопительный сезон: качество воздуха",
-   "kh3": "Горные перевалы: первый снег"
+   "kh1": "Цены на топливо выдержали морозы: дизель — 6,10 сома за литр",
+   "kh2": "Ирад Гидромет сообщил о качестве воздуха в Нуржане; жителям даны рекомендации на период инверсии",
+   "kh3": "Отопительный сезон: качество воздуха"
   }
  }
 });
